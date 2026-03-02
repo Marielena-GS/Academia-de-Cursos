@@ -1,0 +1,13 @@
+uce\edu\web\api\academia\application\CursoService.class
+uce\edu\web\api\academia\interfaces\CursoResource.class
+uce\edu\web\api\academia\interfaces\EstudianteResource.class
+uce\edu\web\api\academia\MyEntity.class
+uce\edu\web\api\academia\application\representation\EstudianteRepresentation.class
+uce\edu\web\api\academia\application\representation\LinkDto.class
+uce\edu\web\api\academia\application\representation\CursoRepresentation.class
+uce\edu\web\api\academia\domain\Curso.class
+uce\edu\web\api\academia\application\EstudianteService.class
+uce\edu\web\api\academia\infraestructure\CursoRepository.class
+uce\edu\web\api\academia\GreetingResource.class
+uce\edu\web\api\academia\domain\Estudiante.class
+uce\edu\web\api\academia\infraestructure\EstudianteRepository.class
